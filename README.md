@@ -1,4 +1,5 @@
-# Addimex_Conn
+# Visualizing the Conditional Network of Polydrug Use and Personality : Distinguishing the Number and Composition of Drugs Used
+
 다중 약물 동시 사용 네트워크와 군집별 성격 프로파일
 관심 분야의 문제를 데이터로 분석하고, 그 결과를 논문과 학회 발표로 발전시킨 연구입니다. 이 저장소에는 분석에 쓴 데이터, 전체 코드, 그림과 표, 최종 보고서가 들어 있습니다.
 
