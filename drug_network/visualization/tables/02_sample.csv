@@ -1,0 +1,32 @@
+﻿범주,명,변수
+영국,1044,Country
+미국,551,Country
+기타,118,Country
+캐나다,87,Country
+호주,52,Country
+아일랜드,20,Country
+뉴질랜드,5,Country
+남성,940,Gender
+여성,937,Gender
+18-24,637,Age
+25-34,480,Age
+35-44,355,Age
+45-54,294,Age
+55-64,93,Age
+65+,18,Age
+백인,1715,Ethnicity
+기타,62,Ethnicity
+흑인,33,Ethnicity
+아시아계,25,Ethnicity
+혼혈(백인/아시아계),20,Ethnicity
+혼혈(백인/흑인),19,Ethnicity
+혼혈(흑인/아시아계),3,Ethnicity
+대학 재학/중퇴,503,Education
+학사,478,Education
+석사,283,Education
+전문 자격증,270,Education
+18세 중단,99,Education
+16세 중단,98,Education
+박사,89,Education
+17세 중단,29,Education
+16세 전 중단,28,Education
